@@ -1,0 +1,38 @@
+.pio
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+.vscode/
+.mypy_cache/
+__pycache__/
+*.pyc
+
+# Co-authored writeup: needs Geraldo's OK before publishing
+writeup/MP2_writeup_Section4_Geraldo_Duc.pdf
+# Draft and scaffold, kept local
+writeup/MP2_writeup_DRAFT.pdf
+writeup/writeup_outline.md
+
+# Olin course material, not mine to republish
+INSTRUCTIONS + Pictures of my design/CanvasInstructions.txt
+INSTRUCTIONS + Pictures of my design/CanvasRubric.png
+INSTRUCTIONS + Pictures of my design/WriteUpInstructions.txt
+
+# Kept local
+writeup/_withdrawn_calib_data.csv
+
+# Not measured data, or source not confirmed. Kept local.
+Sharp Distance Sensor Raw Calibration Report.pdf
+CalibPlot.png
+calibratetxt.txt
+yoshi_points.txt
+yoshi_points_plot.png
+writeup/make_calib.py
+# Generates the co-authored report
+writeup/build_pdf.py
+scan.txt
+scan_yoshi3.txt
+yoshi3_plot.png
+replot.png
+latest_plot.png
